@@ -1,0 +1,5 @@
+node_modules/
+backend/db/match3.db
+backend/package-lock.json
+.DS_Store
+*.log
